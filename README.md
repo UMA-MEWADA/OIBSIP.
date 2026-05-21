@@ -113,7 +113,7 @@ OnlineReservationSystem/
 
 **Uma Mewada**
 OIBSIP Internship — Java Programming Track
-GitHub: https://github.com/UMA-MEWADA/OIBSIP
+GitHub: https://github.com/UMA-MEWADA/OIBSIP.
 
 ---
 
